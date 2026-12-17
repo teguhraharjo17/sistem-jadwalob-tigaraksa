@@ -15,8 +15,8 @@
                 <select id="filterYear"
                         class="form-select dashboard-filter"
                         data-route="{{ route('dashboard.data', ['year' => ':year']) }}">
-                    @foreach(range(date('Y'), 2020) as $year)
-                        <option value="{{ $year }}" {{ $year == date('Y') ? 'selected' : '' }}>{{ $year }}</option>
+                    @foreach(range(now()->year + 1, 2020) as $year)
+                        <option value="{{ $year }}" {{ $year == now()->year ? 'selected' : '' }}>{{ $year }}</option>
                     @endforeach
                 </select>
                 <small class="dashboard-filter__hint">Semua grafik akan otomatis menyesuaikan saat tahun diganti.</small>

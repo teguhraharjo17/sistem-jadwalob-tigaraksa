@@ -62,7 +62,7 @@
                 <div class="col-sm-6 col-lg-2">
                     <label for="filter_tahun" class="form-label">Tahun</label>
                     <select id="filter_tahun" name="tahun" class="form-select">
-                        @for ($i = now()->year; $i >= now()->year - 5; $i--)
+                        @for ($i = now()->year + 1; $i >= now()->year - 5; $i--)
                             <option value="{{ $i }}" {{ $now->year == $i ? 'selected' : '' }}>
                                 {{ $i }}
                             </option>
